@@ -21,7 +21,8 @@ const clientOptions = {
     crypt: {
         cypher: 'AES-256-CBC',
         key: key
-    }
+    },
+    log: { level: 'ERRORS' }
 };
 
 const guacServer = new GuacamoleLite(
